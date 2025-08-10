@@ -1,0 +1,17 @@
+{
+  "name": "ffs-employee-portal",
+  "version": "1.0.0",
+  "description": "a backend at ffs-employee portal code channel",
+  "keywords": [
+    "javascript",
+    "backend",
+    "ffs"
+  ],
+  "license": "ISC",
+  "author": "Ganti Venkata Raghava",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
